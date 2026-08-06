@@ -1,4 +1,8 @@
-## Hi there 👋
+Estudiante de Ingeniería en Software.
+
+## Actualmente
+
+Aprendiendo desarrollo backend, arquitectura de software & SQL.
 
 <!--
 **Gregorio1723/Gregorio1723** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
